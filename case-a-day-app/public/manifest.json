@@ -1,0 +1,13 @@
+{
+  "name": "Case-a-Day",
+  "short_name": "Case-a-Day",
+  "description": "One enterprise system case study a day, for beginner AI & Data Science students.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF7F0",
+  "theme_color": "#3D6B4F",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
